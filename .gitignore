@@ -1,0 +1,15 @@
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Veri seti (Roboflow'dan indirildiğini README'de belirteceğiz)
+dataset/
+
+# Eğitilmiş büyük model ağırlıkları (İstersen best.pt hariç tutabilirsin)
+models/*.pt
+
+# Python ve Jupyter önbellekleri
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
