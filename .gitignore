@@ -6,6 +6,7 @@ env/
 # Veri seti (Roboflow'dan indirildiğini README'de belirteceğiz)
 dataset/
 
+
 # Eğitilmiş büyük model ağırlıkları (İstersen best.pt hariç tutabilirsin)
 models/*.pt
 
