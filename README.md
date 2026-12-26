@@ -45,7 +45,7 @@ streamlit run app.py
 
 ## Veri Seti Notu
 
-`dataset/` klasörü repoya dahil edilmemiştir. Roboflow Universe üzerinde paylaşılan \[Casting Computer Vision Dataset (v10)](https://universe.roboflow.com/new-workspace-kmz9b/casting/dataset/10) kullanılmıştır. Uygulamayı çalıştırmak için kendi test görsellerini arayüzden yükleyebilirsin.
+`dataset/` klasörü repoya dahil edilmemiştir. Roboflow Universe üzerinde paylaşılan [Casting Computer Vision Dataset (v10)](https://universe.roboflow.com/new-workspace-kmz9b/casting/dataset/10) kullanılmıştır. Uygulamayı çalıştırmak için kendi test görsellerini arayüzden yükleyebilirsin.
 
 ## Bilinen Kısıtlar
 
