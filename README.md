@@ -51,11 +51,3 @@ streamlit run app.py
 
 * **Sınıf kapsamı:** Klasik CV boru hattı `scratch` ile `crack` arasında ayrı bir kural uygulamaz; en-boy oranına göre yalnızca `pit` ve `crack` üretir (`casting_with_burr` ve `stain` kapsam dışıdır).
 * **ROI bağımlılığı:** Halka maskesi dışındaki kenar çapakları klasik yöntemde gözden kaçabilir.
-
-
-```bash
-git add README.md
-git commit -m "Add project README"
-git push
-
-```
